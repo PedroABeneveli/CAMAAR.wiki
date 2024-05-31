@@ -1,0 +1,40 @@
+# CAMAAR
+
+Sistema para avaliação de atividades acadêmicas remotas do CIC
+
+## Integrantes
+- Akin Sangiacomo Bazila (221002002)
+- Gustavo Borges Caldas Nogueira (221030016)
+- Luiz Eduardo Pereira dos Reis (221017088)
+- Mateus Oliveira Santos (221029150)
+- Pedro Avila Beneveli (221001972)
+
+## Sprint 1
+
+### Papéis
+- Scrum Master: TODO
+- Product Owner: TODO
+
+### Funcionalidades Desenvolvidas
+Serão desenvolvidas todas as funcionalidades especificadas como obrigatórias nas issues de 98 a 113 do repositório original: https://github.com/EngSwCIC/CAMAAR 
+
+Para o desenvolvimento das funcionalidades estamos também seguindo o protótipo das interfaces no figma exibido em sala.
+
+### Responsável por cada funcionalidade
+A seguir estão quem ficou responsável pela definição do arquivo `*.feature` e, se necessário o arquivo `*_steps.rb`, de cada issue, seguindo a numeração original:
+- Akin Sangiacomo Bazila
+  - Nums
+- Gustavo Borges Caldas Nogueira
+  - Nums
+- Luiz Eduardo Pereira dos Reis
+  - 98, 99, 112
+- Mateus Oliveira Santos
+  - 100, 101
+- Pedro Avila Beneveli
+  - 102, 104, 110
+
+### Política de Branching
+O grupo decidiu utilizar como política de branching a política de branch por feature ou bug, ou seja, para cada feature específica será criada uma branch para que ela seja desenvolvida, depois sendo integrada à branch main por meio de um _Pull Request_ (PR).
+
+### Pontos
+TODO
