@@ -12,26 +12,28 @@ Sistema para avaliação de atividades acadêmicas remotas do CIC
 ## Sprint 1
 
 ### Papéis
-- Scrum Master: TODO
+- Scrum Master: Pedro Avila Beneveli
 - Product Owner: TODO
 
 ### Funcionalidades Desenvolvidas
 Serão desenvolvidas todas as funcionalidades especificadas como obrigatórias nas issues de 98 a 113 do repositório original: https://github.com/EngSwCIC/CAMAAR 
+
+Porém, o grupo observou que as issues 108 e 98 eram extremamente similares, então decidimos não fazer um ```.feature específico para a 108, visto que a 98 foi desenvolvida antes
 
 Para o desenvolvimento das funcionalidades estamos também seguindo o protótipo das interfaces no figma exibido em sala.
 
 ### Responsável por cada funcionalidade
 A seguir estão quem ficou responsável pela definição do arquivo `*.feature` e, se necessário o arquivo `*_steps.rb`, de cada issue, seguindo a numeração original:
 - Akin Sangiacomo Bazila
-  - Nums
+  - 105
 - Gustavo Borges Caldas Nogueira
-  - Nums
+  - 103, 109
 - Luiz Eduardo Pereira dos Reis
   - 98, 99, 112
 - Mateus Oliveira Santos
   - 100, 101
 - Pedro Avila Beneveli
-  - 102, 104, 110
+  - 102, 104, 110, 111
 
 ### Política de Branching
 O grupo decidiu utilizar como política de branching a política de branch por feature ou bug, ou seja, para cada feature específica será criada uma branch para que ela seja desenvolvida, depois sendo integrada à branch main por meio de um _Pull Request_ (PR).
