@@ -13,7 +13,7 @@ Sistema para avaliação de atividades acadêmicas remotas do CIC
 
 ### Papéis
 - Scrum Master: Pedro Avila Beneveli
-- Product Owner: TODO
+- Product Owner: Mateus Oliveira Santos
 
 ### Funcionalidades Desenvolvidas
 Serão desenvolvidas todas as funcionalidades especificadas como obrigatórias nas issues de 98 a 113 do repositório original: https://github.com/EngSwCIC/CAMAAR 
@@ -38,5 +38,16 @@ A seguir estão quem ficou responsável pela definição do arquivo `*.feature` 
 ### Política de Branching
 O grupo decidiu utilizar como política de branching a política de branch por feature ou bug, ou seja, para cada feature específica será criada uma branch para que ela seja desenvolvida, depois sendo integrada à branch main por meio de um _Pull Request_ (PR).
 
-### Pontos
-TODO
+### Pontos das histórias de usuário
+- 98: 2
+- 99: 2
+- 100: 3
+- 101: 1
+- 102: 2
+- 103: 1
+- 104: 2
+- 105: 2
+- 109: 1
+- 110: 1
+- 111: 1
+- 112: 2
