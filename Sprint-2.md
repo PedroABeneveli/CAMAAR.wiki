@@ -1,6 +1,7 @@
 # Sprint 2
 
 Scrum Master: Mateus Oliveira Santos
+
 Product Owner: Luiz Eduardo Pereira dos Reis
 
 ## Features Desenvolvidas
