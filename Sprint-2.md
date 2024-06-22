@@ -24,7 +24,8 @@ Obs.: As features em que aparecem duas pessoas responsáveis foram feitas de for
   - Luiz Eduardo Pereira dos Reis
 - Criar Formulário de Avaliação (#103)
   - Gustavo Borges Caldas Nogueira
-  - Luiz Eduardo Pereira dos Reis
+  - Mateus Oliveira Santos
+  - Pedro Avila Beneveli
 - Sistema de Login (#104)
   - Mateus Oliveira Santos
 - Sistema de Definição de Senha (#105)
