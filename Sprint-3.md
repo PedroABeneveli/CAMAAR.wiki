@@ -18,3 +18,7 @@ A divisão de tarefas e responsabilidades do grupo se deu da seguinte forma:
 * Cobertura dos testes: Gustavo Borges Caldas Nogueira, Luiz Eduardo Pereira Reis e Mateus Oliveira Santos
 * Happy path e Sad path das features do Cucumber/RSpec: Todos
 * Documentação do código: Akin Sangiacomo Bazila
+
+Na parte do refatoramento do código, as responsabilidades foram distribuídas assim:
+* Refatoramento dos templates: Mateus Oliveira Santos
+* Refatoramento da importação de dados: Pedro Avila Beneveli
